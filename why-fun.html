@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why fun? · That Could Be Fun</title>
+  <meta name="description" content="People stick to what they enjoy. That’s why we put fun at the heart of the process.">
+  <link rel="canonical" href="https://thatcouldbefun.co/why-fun.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Why fun?">
+  <meta property="og:description" content="People stick to what they enjoy. That’s why we put fun at the heart of the process.">
+  <meta property="og:url" content="https://thatcouldbefun.co/why-fun.html">
+  <meta property="og:image" content="https://thatcouldbefun.co/assets/img/hero-over-the-fence.webp">
+  <meta name="theme-color" content="#f4f4f2">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/permanent-marker.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html">That Could Be Fun…</a>
+      <nav class="nav header-nav" aria-label="Main">
+        <a href="index.html#about">About</a>
+        <a href="index.html#nick">Nick</a>
+        <a href="index.html#how-it-works">How it works</a>
+        <a href="why-fun.html" aria-current="page">Why fun?</a>
+        <a href="what-about-ai.html">What about AI?</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <details class="menu">
+        <summary>Menu</summary>
+        <nav class="nav" aria-label="Main (mobile)">
+          <a href="index.html#about">About</a>
+          <a href="index.html#nick">Nick</a>
+          <a href="index.html#how-it-works">How it works</a>
+          <a href="why-fun.html" aria-current="page">Why fun?</a>
+          <a href="what-about-ai.html">What about AI?</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page fun">
+      <div class="wrap">
+        <p class="eyebrow">How we work</p>
+        <h1 class="marker">Why <span class="scribble">fun</span>?</h1>
+        <div class="page-grid">
+          <div class="copy">
+            <p class="answer marker">People are more likely to do something if they enjoy doing it.</p>
+            <p>Any behavioural scientist will tell you that.</p>
+            <p>Every strategy exists to help you reach your goals. But in every piece of work I’ve ever done, the x factor has never been the quality of the strategy. It’s been whether people stick to it.</p>
+            <p class="kicker">That Could Be Fun starts from a simple idea: you’ll only use what we create if you enjoy it.</p>
+          </div>
+          <div class="range" aria-label="From one-hour talks to three-month strategy rewrites">
+            <p class="range-end marker">1-hour talks</p>
+            <svg class="range-arrow" viewBox="0 0 40 160" aria-hidden="true"><path d="M20 6 C 14 40, 27 80, 19 146 M 8 128 L 19 150 L 31 129" fill="none" stroke="#d6312b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <p class="range-end marker">3-month strategy rewrites</p>
+            <p class="range-note">…and everything in between, with fun at the heart of the process.</p>
+          </div>
+        </div>
+        <p class="next"><a href="index.html#how-it-works">See how it works →</a></p>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <h2 class="marker">Get in touch:</h2>
+        <a class="email" href="mailto:nick@thatcouldbefun.co">Nick@thatcouldbefun.co</a>
+        <div class="social">
+          <a href="https://www.linkedin.com/in/nick-geoghegan" rel="me noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm6.5 0h3.8v1.5h.06c.53-1 1.83-1.8 3.66-1.8 3.9 0 4.48 2.4 4.48 5.6v5.7h-4v-5c0-1.3 0-2.9-1.8-2.9s-2.1 1.4-2.1 2.8v5.1h-4z"/></svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">© <span id="year">2026</span> That Could Be Fun</div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();
+  // close the mobile menu after picking a link
+  document.querySelectorAll('.menu a').forEach(a => a.addEventListener('click', () => a.closest('details').removeAttribute('open')));</script>
+</body>
+</html>
