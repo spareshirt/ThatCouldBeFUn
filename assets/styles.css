@@ -254,11 +254,10 @@ section + section { border-top: 1px dashed rgb(17 16 16 / 0.18); }
   color: var(--red-pen); font-size: 1.05rem; margin-top: 2px;
 }
 
-/* from a 1-hour talk to a 3-month rewrite */
+/* impact vs time & commitment chart (hand-drawn SVG, made by a script: wobbly circles) */
 .range { transform: rotate(-1.2deg); text-align: center; }
-.range-end { font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem); line-height: 1.1; margin: 0; }
-.range-arrow { display: block; width: 40px; height: 110px; margin: 10px auto; }
-.range-note { margin: 22px 0 0; color: var(--ink-soft); }
+.range-note { margin: 8px 0 0; color: var(--ink-soft); }
+.viz svg { display: block; width: 100%; height: auto; }
 
 @media (max-width: 860px) {
   .page-grid { grid-template-columns: 1fr; }
