@@ -216,7 +216,7 @@ section + section { border-top: 1px dashed rgb(17 16 16 / 0.18); }
 /* ---------- inner pages (Why fun?, What about AI?) ---------- */
 .nav a[aria-current="page"] { border-bottom-color: var(--red-pen); }
 .page .eyebrow { margin-bottom: 18px; }
-.page h1 { font-size: clamp(2.6rem, 1.6rem + 4.4vw, 5.2rem); margin: 0 0 48px; max-width: 16ch; }
+.page h2 { font-size: clamp(2.6rem, 1.6rem + 4.4vw, 5.2rem); margin: 0 0 48px; max-width: 16ch; }
 .page-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: clamp(32px, 6vw, 80px); align-items: start; }
 .page .copy p { margin: 0 0 1.1em; max-width: 50ch; }
 .page .copy .answer { font-size: clamp(1.7rem, 1.2rem + 2vw, 2.6rem); line-height: 1.15; margin-bottom: 0.5em; }
