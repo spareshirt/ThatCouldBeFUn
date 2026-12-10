@@ -212,3 +212,55 @@ section + section { border-top: 1px dashed rgb(17 16 16 / 0.18); }
   .nick .snap { margin: 0 auto; max-width: 340px; }
   .rules { grid-template-columns: 1fr; }
 }
+
+/* ---------- inner pages (Why fun?, What about AI?) ---------- */
+.nav a[aria-current="page"] { border-bottom-color: var(--red-pen); }
+.page .eyebrow { margin-bottom: 18px; }
+.page h1 { font-size: clamp(2.6rem, 1.6rem + 4.4vw, 5.2rem); margin: 0 0 48px; max-width: 16ch; }
+.page-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: clamp(32px, 6vw, 80px); align-items: start; }
+.page .copy p { margin: 0 0 1.1em; max-width: 50ch; }
+.page .copy .answer { font-size: clamp(1.7rem, 1.2rem + 2vw, 2.6rem); line-height: 1.15; margin-bottom: 0.5em; }
+.page .copy .kicker { font-weight: 600; font-size: 1.15em; }
+.next { margin: 48px 0 0; }
+.next a {
+  font-family: var(--marker); font-size: 1.3rem; text-decoration: none;
+  border-bottom: 3px solid var(--red-pen); padding-bottom: 2px;
+}
+.next a:hover, .next a:focus-visible { color: var(--red-pen); }
+
+/* a to-do list on a notebook card */
+.todo, .range {
+  background: #fff; border: 2px solid var(--ink); border-radius: 14px;
+  padding: 28px 28px 30px; box-shadow: 6px 6px 0 var(--ink);
+  transform: rotate(1.2deg);
+}
+.todo-title { font-size: 1.7rem; margin: 0 0 14px; }
+.todo ul { list-style: none; margin: 0; padding: 0; }
+.todo li {
+  position: relative; padding: 10px 0 10px 40px; line-height: 1.35;
+  border-top: 1px dashed rgb(17 16 16 / 0.18);
+}
+.todo li::before { /* empty tick box */
+  content: ""; position: absolute; left: 2px; top: 12px; width: 20px; height: 20px;
+  border: 2px solid var(--ink); border-radius: 4px; transform: rotate(-3deg);
+}
+.todo li.done span { text-decoration: line-through; text-decoration-color: var(--red-pen); text-decoration-thickness: 2px; color: var(--ink-soft); }
+.todo li.done::after { /* red tick */
+  content: ""; position: absolute; left: 0; top: 4px; width: 30px; height: 26px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 26'%3E%3Cpath d='M4 14 L 11 22 L 27 3' fill='none' stroke='%23d6312b' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center / contain;
+}
+.todo em {
+  display: block; font-style: normal; font-family: var(--marker);
+  color: var(--red-pen); font-size: 1.05rem; margin-top: 2px;
+}
+
+/* from a 1-hour talk to a 3-month rewrite */
+.range { transform: rotate(-1.2deg); text-align: center; }
+.range-end { font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem); line-height: 1.1; margin: 0; }
+.range-arrow { display: block; width: 40px; height: 110px; margin: 10px auto; }
+.range-note { margin: 22px 0 0; color: var(--ink-soft); }
+
+@media (max-width: 860px) {
+  .page-grid { grid-template-columns: 1fr; }
+  .todo, .range { max-width: 460px; }
+}

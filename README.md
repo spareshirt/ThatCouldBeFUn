@@ -4,6 +4,7 @@ The That Could Be Fun site, rebuilt by hand from the Canva version (Dec 2026). P
 and no framework, so it can be opened, edited and hosted anywhere.
 
 - `index.html`: all the words. Each section (`#home`, `#about`, `#nick`, `#how-it-works`, `#contact`) is a `<section>`.
+- `why-fun.html`, `what-about-ai.html`: two inner pages. They repeat the header and contact block from `index.html`, so a menu change needs making in all three files.
 - `assets/styles.css`: the look. Colours and fonts are at the top in `:root`.
 - `assets/img/`: images (WebP). `assets/fonts/`: self-hosted fonts, so visitors' browsers never call Google.
 - `favicon.svg`: the browser-tab icon (replaces Canva's "C").
